@@ -67,7 +67,7 @@ result = []
 for period_idx, period in enumerate(timetable):
 subject_code = str(period[weekday])
 subject_name = SUBJECT_MAP.get(subject_code, subject_code)
-if subject_name != “없음”:
+if subject_name != '없음':
 result.append(f"{period_idx + 1}교시: {subject_name}")
 return "\n".join(result) if result else "시간표 정보가 없어요."
 except Exception as e:
