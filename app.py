@@ -3,7 +3,7 @@ from datetime import datetime
 import pytz
 import requests
 
-app = Flask(**name**)
+app = Flask(__name__)
 
 @app.route('/search', methods=['GET'])
 def search_school():
