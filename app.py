@@ -145,3 +145,9 @@ return jsonify({
 
 if **name** == ‘**main**’:
 app.run(host=‘0.0.0.0’, port=5000, debug=True)
+
+
+@app.route('/ping')
+def ping():
+    return 'OK', 200
+
